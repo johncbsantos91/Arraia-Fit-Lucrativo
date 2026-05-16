@@ -1,0 +1,8 @@
+{
+  "name": "Arraiá Fit Lucrativo",
+  "description": "Uma página de vendas moderna e elegante para o ebook Arraiá Fit Lucrativo, focado em receitas juninas saudáveis e renda extra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
